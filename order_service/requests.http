@@ -1,0 +1,4 @@
+curl -X POST http://localhost:4000/cart \
+  -H "Content-Type: application/json" \
+  -d '{"item":"Mobile Product","price":19.99}'
+
